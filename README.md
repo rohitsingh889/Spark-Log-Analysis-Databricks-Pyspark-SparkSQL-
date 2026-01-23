@@ -170,6 +170,25 @@ Parquet was chosen for its:
 
 The final cleaned and feature-engineered dataset was stored in **Parquet format**:
 
+## 📦 Notebook Access & File Size Note
+
+Due to the large size of the Databricks notebook (generated from processing ~1 million log records and multiple visualizations), the notebook file exceeds GitHub’s recommended size limits.
+
+To keep the repository clean and manageable, the notebook has been **compressed and uploaded as a ZIP file**.
+
+### 🔍 How to View the Notebook
+1. Download the ZIP file from this repository
+2. Extract the contents locally
+3. Import the notebook into your Databricks workspace  
+   *(or open it using a compatible Jupyter/Databricks/VS code environment)*
+
+This approach ensures the **full project implementation, analysis, and visualizations** are preserved and accessible without truncation or loss of content.
+
+---
+
+📌 *Note:* All core logic, transformations, and analytical steps are documented within the notebook itself.
+
+
 ## 👨‍💻 Author & Project Context
 
 **Rohit Raj Singh**
