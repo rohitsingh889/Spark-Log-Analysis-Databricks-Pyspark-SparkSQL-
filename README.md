@@ -18,7 +18,7 @@ category: Data Engineering Mini Project
 
 # Spark Log Analysis (Databricks + PySpark + Spark SQL)
 
-![Stocks_Logo]()
+![Logo](https://github.com/rohitsingh889/Spark-Log-Analysis-Databricks-Pyspark-SparkSQL-/blob/main/Apache_Spark_logo.svg.png)
 
 
 ## 📌 Overview
@@ -169,4 +169,28 @@ Parquet was chosen for its:
 - Monitoring dashboards and alerting on error thresholds
 
 The final cleaned and feature-engineered dataset was stored in **Parquet format**:
+
+## 👨‍💻 Author & Project Context
+
+**Rohit Raj Singh**
+
+This project is part of my professional data engineering portfolio and demonstrates an end-to-end **Apache Spark–based log analytics pipeline** built on **Databricks** using **PySpark and Spark SQL**.
+
+The project focuses on processing large-scale unstructured Apache server logs and transforming them into analytics-ready datasets, following real-world batch data engineering practices.
+
+### 🔑 Key skills demonstrated:
+- Large-scale log ingestion using Apache Spark
+- Parsing unstructured Apache logs with regex (`regexp_extract`)
+- Data cleaning, schema validation, and type casting
+- Feature engineering for HTTP status categorization and performance metrics
+- Analytical processing using PySpark DataFrame API and Spark SQL
+- Performance, traffic, and error analysis for operational insights
+- Data visualization using Matplotlib and Seaborn
+- Persisting refined datasets in Parquet format for data lake–ready storage
+
+This project reflects a **production-oriented approach to batch analytics**, emphasizing scalability, data quality, and actionable insights.
+
+📬 **LinkedIn:**  
+[Connect with me professionally](https://www.linkedin.com/in/rohit-raj-singh-3030172a4?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+
 
