@@ -18,6 +18,9 @@ category: Data Engineering Mini Project
 
 # Spark Log Analysis (Databricks + PySpark + Spark SQL)
 
+![Stocks_Logo]()
+
+
 ## 📌 Overview
 This project implements an end-to-end **Spark-based log analytics pipeline** using **PySpark on Databricks**.  
 Large-scale unstructured Apache server logs are ingested, parsed into structured Spark DataFrames, analyzed using **PySpark DataFrame API and Spark SQL**, visualized using Python libraries, and persisted in **Parquet format** for efficient analytics and data-lake–ready storage.
@@ -155,11 +158,11 @@ Parquet was chosen for its:
 ---
 
 ## ✅ Project Status
-**Completed** — This project fully satisfies the requirements of a Spark-based log analysis mini project and is suitable for portfolios and technical interviews.
+**Completed** — This project fully satisfies the requirements of a Spark-based log analysis mini project.
 
 ---
 
-## 🚀 Future Enhancements (Optional)
+## 🚀 Future Enhancements
 - Real-time log ingestion using Apache Kafka
 - Delta Lake for ACID-compliant storage
 - Streaming analytics with Spark Structured Streaming
