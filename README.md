@@ -9,7 +9,7 @@ tools:
   - Matplotlib
   - Seaborn
 dataset:
-  name: Apache Server Logs (Synthetic)
+  name: Apache Server Logs
   source: Kaggle
   url: https://www.kaggle.com/datasets/vishnu0399/server-logs/code
 storage_format: Parquet
